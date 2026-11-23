@@ -51,6 +51,64 @@
       ],
       "limitations": "这是一篇单源政策观察，不是中国塑胶市场综合行情，也不能证明京瀚具备某个生物基牌号、环保认证或品牌授权。具体产品要求仍应按适用规则和客户资料核对。",
       "editorialMethod": "AI 辅助整理与原文逐项核对，未经独立人工审核"
+    },
+    {
+      "id": "eu-plastic-waste-export-ban-20261120",
+      "title": "欧盟禁止向非经合组织国家出口塑料废物：适用范围与行业观察",
+      "summary": "欧盟自2026年11月21日起禁止向非经合组织国家出口塑料废物。本文梳理已生效措施、欧委会观点及其对再生塑料供应链观察的边界，不将其解读为中国塑料价格行情。",
+      "originIds": [
+        "https://environment.ec.europa.eu/news/eu-bans-plastic-waste-exports-non-oecd-countries-2026-11-20_en|2026-11-20|af84cdd7074bf61f5d643bbe9b5969f42db4533067bbb4a1b898b99f82169a20"
+      ],
+      "reviewedAt": "2026-11-23T00:03:20.000Z",
+      "publishedAt": "2026-11-23T00:03:20.000Z",
+      "demo": false,
+      "status": "approved",
+      "publicationApproved": true,
+      "sources": [
+        {
+          "name": "欧盟委员会环境总司：欧盟禁止向非经合组织国家出口塑料废物",
+          "url": "https://environment.ec.europa.eu/news/eu-bans-plastic-waste-exports-non-oecd-countries-2026-11-20_en",
+          "dataPeriod": "2026年11月20日公告；禁令自2026年11月21日起适用，至少持续至2029年5月21日",
+          "evidenceLocation": "原文标题、首段、Waste Shipment Regulation段落、Raising the bar on plastic waste exports及Background段落",
+          "reuseApproved": true,
+          "publishedOn": "2026-11-20",
+          "collectedAt": "2026-11-23T00:03:03.298Z",
+          "evidenceHash": "af84cdd7074bf61f5d643bbe9b5969f42db4533067bbb4a1b898b99f82169a20",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://commission.europa.eu/legal-notice_en",
+          "author": "European Commission · Directorate-General for Environment"
+        }
+      ],
+      "facts": [
+        {
+          "text": "欧盟自2026年11月21日起禁止向非经合组织国家出口塑料废物；该措施依据欧盟《废物运输条例》，至少适用至2029年5月21日。",
+          "sourceIndex": 0
+        },
+        {
+          "text": "欧盟向经合组织国家出口塑料废物仍可继续，但将接受更严格审查，欧委会将评估主要接收国是否具备环境无害化管理能力。",
+          "sourceIndex": 0
+        },
+        {
+          "text": "欧委会公告称，欧盟每年产生约4000万吨塑料废物，年出口量约为100万至150万吨；2025年出口量约一半流向经合组织国家、一半流向非经合组织国家。",
+          "sourceIndex": 0
+        }
+      ],
+      "sourceViews": [
+        {
+          "text": "欧委会认为，向非经合组织国家出口塑料废物可能造成严重环境问题，并表示该禁令旨在让欧盟对自身产生的废物承担更大责任。",
+          "sourceIndex": 0
+        },
+        {
+          "text": "欧委会将该措施置于减少塑料污染、加强循环经济和提升欧洲塑料回收能力的政策框架中。",
+          "sourceIndex": 0
+        }
+      ],
+      "analysis": [
+        "从供应链观察角度看，出口渠道收紧可能促使更多欧盟塑料废物在本地寻找分类、回收和再生利用能力；但原文没有提供具体树脂品种、再生料价格、库存或新增产能数据，因此不能据此判断PA6、PA66、POM或中国再生塑料价格涨跌。",
+        "若企业涉及欧洲再生材料或包装供应链，可关注客户对废物来源、回收路径、再生含量及可追溯资料的要求变化。这是基于政策方向的业务观察，不是对任何企业的合规结论，也不代表京瀚具备相关认证或产品能力。"
+      ],
+      "limitations": "本文依据欧盟委员会环境总司单一官方公告整理，只说明欧盟塑料废物出口政策及相关机构观点，不覆盖各成员国执行细则、海关分类、经合组织接收国审查结果或中国市场成交情况。具体适用范围与业务义务应结合正式法规、货物分类和专业意见核对。",
+      "editorialMethod": "AI 辅助整理与原文逐项核对，未经独立人工审核"
     }
   ]
 }
