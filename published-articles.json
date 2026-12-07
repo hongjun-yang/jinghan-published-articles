@@ -109,6 +109,73 @@
       ],
       "limitations": "本文依据欧盟委员会环境总司单一官方公告整理，只说明欧盟塑料废物出口政策及相关机构观点，不覆盖各成员国执行细则、海关分类、经合组织接收国审查结果或中国市场成交情况。具体适用范围与业务义务应结合正式法规、货物分类和专业意见核对。",
       "editorialMethod": "AI 辅助整理与原文逐项核对，未经独立人工审核"
+    },
+    {
+      "id": "pha-medical-packaging-research-20261201",
+      "title": "PHA医用敷料与包装研究：从可降解设想到应用仍需哪些验证？",
+      "summary": "欧盟Horizon报道一项使用PHA开发医用敷料和保护性包装的研究。项目仍在材料、灭菌保护、安全性及不同环境降解等方面开展验证，相关产品尚未具备医疗应用条件。",
+      "originIds": [
+        "https://projects.research-and-innovation.ec.europa.eu/en/horizon-magazine/healing-wounds-and-reducing-waste-creating-bandages-future|2026-12-01|c83fdf58bf273b8ae4ed017e6e841e86909851e30c71d6add9591d6cfa0c0183"
+      ],
+      "reviewedAt": "2026-12-07T00:06:00.000Z",
+      "publishedAt": "2026-12-07T00:06:00.000Z",
+      "demo": false,
+      "status": "approved",
+      "publicationApproved": true,
+      "sources": [
+        {
+          "name": "Horizon：Healing wounds and reducing waste: creating the bandages of the future",
+          "url": "https://projects.research-and-innovation.ec.europa.eu/en/horizon-magazine/healing-wounds-and-reducing-waste-creating-bandages-future",
+          "dataPeriod": "2026年12月1日发布；ANIPH项目研究计划持续至2028年",
+          "evidenceLocation": "原文发布日期与署名、Designing biodegradable wound dressings、Testing breakdown and safety、Beyond emergency care段落",
+          "reuseApproved": true,
+          "publishedOn": "2026-12-01",
+          "collectedAt": "2026-12-07T00:05:28.207Z",
+          "evidenceHash": "c83fdf58bf273b8ae4ed017e6e841e86909851e30c71d6add9591d6cfa0c0183",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://projects.research-and-innovation.ec.europa.eu/en/horizon-magazine/republish-our-stories",
+          "author": "Hannah Docter-Loeb"
+        }
+      ],
+      "facts": [
+        {
+          "text": "Horizon于2026年12月1日报道，欧盟资助的ANIPH项目正在开发可在适宜条件下自然降解的医用敷料和保护性包装。",
+          "sourceIndex": 0
+        },
+        {
+          "text": "研究团队使用聚羟基脂肪酸酯（PHA）材料，并测试以啤酒酿造剩余酵母和富含糖的农业残余物为原料制备PHBV；所得材料已被用于3D打印柔性网状结构。",
+          "sourceIndex": 0
+        },
+        {
+          "text": "项目还在开发带阻水涂层的PHA薄膜包装，并计划评估材料在土壤、淡水和海洋环境中的降解表现，同时研究包装是否可以回收。",
+          "sourceIndex": 0
+        },
+        {
+          "text": "原文明确表示，这些敷料尚未准备好用于医疗用途；在计划于2028年结束的研究期间，团队仍需完善材料并完成安全性和生物降解评估。",
+          "sourceIndex": 0
+        }
+      ],
+      "sourceViews": [
+        {
+          "text": "项目研究人员认为，材料既要在使用阶段保持足够耐久和保护性，也要在合适的处置条件下安全降解。",
+          "sourceIndex": 0
+        },
+        {
+          "text": "研究团队表示，即使敷料可生物降解，使用后的产品仍属于医疗废物，需要按照适当方式分类、处理和处置。",
+          "sourceIndex": 0
+        },
+        {
+          "text": "受访研究人员认为，如果后续满足安全、性能和稳定规模化制造要求，相关包装概念未来也可能拓展到食品饮料或农业等领域。",
+          "sourceIndex": 0
+        }
+      ],
+      "analysis": [
+        "从材料开发角度看，这项研究同时处理功能保持、阻隔涂层、灭菌保护、降解环境和潜在回收性，说明“使用生物基聚合物”本身并不足以证明成品能够安全降解或适合具体应用；成品结构、涂层、制造工艺和最终处置条件仍需分别验证。",
+        "对塑料材料供应链而言，可关注客户是否把生物基来源、使用期性能、降解条件、回收路径和可追溯资料分开提出要求。这只是基于研究方向的业务观察，不构成产品合规或医疗应用结论。",
+        "原文没有提供中国PA6、PA66、POM或PHA市场的成交价格、库存、订单和产能数据，也没有涉及京瀚的产品验证，因此不能据此判断国内牌号涨跌或宣称公司具备相关材料、认证或医疗供货能力。"
+      ],
+      "limitations": "本文依据Horizon单篇科研报道整理，反映的是仍在推进的欧盟资助研究，不代表产品已经商业化、获得医疗许可或适用于所有处置环境；项目结论仍受后续安全、性能、降解和规模化验证限制。本文依据Horizon原文制作中文摘要，This article was originally published in Horizon, the EU Research and Innovation magazine. 原文记者为Hannah Docter-Loeb，文字许可为CC BY 4.0；本文未复用原文配图。",
+      "editorialMethod": "AI 辅助整理与原文逐项核对，未经独立人工审核"
     }
   ]
 }
